@@ -1,7 +1,7 @@
 package com.myfirstcorejavaproject.arrays;
 
 import java.util.Scanner;
-// wap to fund second highest number
+// wap to find second highest number
 
 public class Demo17 {
 
