@@ -2,7 +2,7 @@ package com.oops.inheritance;
 
 class Animallll1{
 	void sound() {
-		System.out.println("Animals cannaot talk but can sound");
+		System.out.println("Animals cannot talk but can sound");
 	}
 	void walk() {
 		System.out.println("Animals can walk and also run");
