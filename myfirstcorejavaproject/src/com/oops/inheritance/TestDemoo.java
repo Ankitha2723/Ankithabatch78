@@ -21,6 +21,7 @@ public class TestDemoo {
 			//step2:establish the connection object info
 			con=DriverManager.getConnection("jdbc:mysql://localhost:3306/batch78","root","root");
 			System.out.println("connection Esatablished");
+			//statement creation
 			st=con.createStatement();
 			String sql="select * from emp";
 			rs=st.executeQuery(sql);
