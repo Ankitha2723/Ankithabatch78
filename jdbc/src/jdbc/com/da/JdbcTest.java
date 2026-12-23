@@ -11,7 +11,7 @@ public class JdbcTest {
 			Class.forName("com.mysql.cj.jdbc.Driver");
 			Connection con=DriverManager.getConnection("jdbc:mysql://localhost:3306/batch78","root","root");
 			PreparedStatement pr=con.prepareStatement("insert into student values(?,?,?,?)");
-			pr.setInt(1, 11);
+			pr.setInt(1, 10);
 			pr.setString(2, "manisha");
 			pr.setInt(3,50);
 			pr.setString(4, "cse");
