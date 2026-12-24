@@ -1,8 +1,10 @@
 package jdbc.com.da;
 
+import java.sql.CallableStatement;
 import java.sql.Connection;
 import java.sql.PreparedStatement;
 import java.sql.ResultSet;
+import java.sql.Types;
 
 import com.b789.utility.DbConnection;
 import com.jdbc.model.StudentData;
@@ -64,6 +66,30 @@ public class Jdbctest1 {
 		}catch(Exception e) {
 			System.out.println(e);
 		}
+	}
+		public void callable() {
+			Connection con;
+		
+			try {
+			con=DbConnection.getconnection();
+			CallableStatement cs=con.prepareCall("{call batch78.new_procedure20(?)}");
+			cs.registerOutParameter(1, Types.INTEGER);
+			cs.execute();
+			int n = cs.getInt(1);
+			System.out.println(n);
+			if(n>0) {
+				System.out.println("values are executed");
+			}else{
+				System.out.println("failed");
+			
+			}
+			con.close();		
+			
+		}catch(Exception e) {
+			System.out.println(e);
+		}
+		
+		
 	}
 
 }

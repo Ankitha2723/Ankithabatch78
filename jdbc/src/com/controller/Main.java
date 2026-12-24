@@ -14,9 +14,12 @@ public class Main {
 		s.setStname("anshu");
 		s.setMarks(40);
 		s.setBranch("ece");
+	
 		
-		jd.insert(s);
-		jd.select(s);
+	//	jd.insert(s);
+		//jd.select(s);
+		jd.callable();
+		
 		// TODO Auto-generated method stub
 
 	}
