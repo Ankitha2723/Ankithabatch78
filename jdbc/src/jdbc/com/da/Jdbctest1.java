@@ -9,7 +9,7 @@ import java.sql.Types;
 import com.b789.utility.DbConnection;
 import com.jdbc.model.StudentData;
 
-public class Jdbctest1 {
+public class Jdbctest1 implements JdbcexampleInterface {
 	
 	
 	
@@ -41,7 +41,7 @@ public class Jdbctest1 {
 		}
 		
 	}
-	public void select(StudentData s) {
+	public void select() {
 		Connection con;
 		
 		try {
@@ -91,6 +91,34 @@ public class Jdbctest1 {
 		
 		
 	}
+		
+			
+		
+		@Override
+		public void updateById(int id, StudentData s) {
+			Connection con;
+			try {
+				con=DbConnection.getconnection();
+				PreparedStatement pr=con.prepareStatement("update student set name=?,marks=? where id=?");
+				
+				pr.setString(1,s.getStname());
+				pr.setInt(2,s.getMarks());
+				pr.setInt(3,id);
+				int n=pr.executeUpdate();
+				if(n>0) {
+					System.out.println(n+": rows are effected");
+				}else {
+					System.out.println("failed");
+				}
+				
+				
+		
+			}catch(Exception e) {
+				System.out.println(e);
+			}
+			// TODO Auto-generated method stub
+			
+		}
 
 }
 

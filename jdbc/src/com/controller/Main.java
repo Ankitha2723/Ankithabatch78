@@ -10,15 +10,18 @@ public class Main {
 	public static void main(String[] args) {
 		Jdbctest1 jd=new Jdbctest1();
 		StudentData s=new StudentData();
-		s.setStno(12);
-		s.setStname("anshu");
-		s.setMarks(40);
-		s.setBranch("ece");
+		//
+		
+		//s.setStno(1);
+		s.setStname("ANKITHAA");
+		s.setMarks(90);
+		//s.setBranch("ece");
 	
 		
 	//	jd.insert(s);
 		//jd.select(s);
-		jd.callable();
+		//jd.callable();
+		jd.updateById(1, s);
 		
 		// TODO Auto-generated method stub
 
