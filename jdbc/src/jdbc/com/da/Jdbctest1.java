@@ -119,6 +119,29 @@ public class Jdbctest1 implements JdbcexampleInterface {
 			// TODO Auto-generated method stub
 			
 		}
+		public void deleteById(int id) {
+		   Connection con;
+		   try {
+			   con=DbConnection.getconnection();
+		   PreparedStatement pr=con.prepareStatement("delete  from student where id=?");
+		   pr.setInt(1,1);
+		   int n=pr.executeUpdate();
+		   if(n>0) {
+				System.out.println(n+": rows are effected");
+			}else {
+				System.out.println("failed");
+			}
+			
+			
+	
+		}catch(Exception e) {
+			System.out.println(e);
+		}
+		   
+		   
+			
+		}
+		
 
 }
 

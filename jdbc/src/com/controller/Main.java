@@ -21,7 +21,8 @@ public class Main {
 	//	jd.insert(s);
 		//jd.select(s);
 		//jd.callable();
-		jd.updateById(1, s);
+		//jd.updateById(1, s);
+		jd.deleteById(1);
 		
 		// TODO Auto-generated method stub
 
