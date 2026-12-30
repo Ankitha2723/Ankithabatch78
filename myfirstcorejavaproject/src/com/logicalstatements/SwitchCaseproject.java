@@ -3,7 +3,7 @@ package com.logicalstatements;
 import java.util.Scanner;
 
 //WA POC  related to order invoice Management
-public class TestDemo5 {
+public class SwitchCaseproject {
 
 	public static void main(String[] args) {
 		Scanner sc=new Scanner(System.in);
